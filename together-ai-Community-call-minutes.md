@@ -10,6 +10,21 @@ You can check out our latest community meetings discussions here
 
 ### March - 2018 Meeting minutes:
 
+### 2018-05-14 Community Call
+
+### Attendees
+- Tab
+- Diganta
+- Omen
+- abhi
+
+#### Topic 1 : Discussion about individual progress.
+#### Topic 2 : Getting basics cleared till end of may.
+Beginning an algorithm a week from the start of June.
+#### Topic 3 : Discussion of about how the blog will proceed.
+1st Blog will be related to motive of the group and members which make the group possible.
+2nd blog will be of learning resources and different paths an individual can take.
+
 ### 2018-04-25 Community Call
 
 ### Attendees
